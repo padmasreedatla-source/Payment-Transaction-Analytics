@@ -1,0 +1,11 @@
+merchant_id	merchant_name	category
+M001	Amazon	E-Commerce
+M002	Flipkart	E-Commerce
+M003	Myntra	Fashion
+M004	Swiggy	Food Delivery
+M005	Zomato	Food Delivery
+M006	Uber	Transport
+M007	Ola	Transport
+M008	BigBasket	Grocery
+M009	Reliance Digital	Electronics
+M010	BookMyShow	Entertainment

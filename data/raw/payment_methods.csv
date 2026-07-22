@@ -1,0 +1,6 @@
+payment_method_id	payment_method
+PM01	UPI
+PM02	Credit Card
+PM03	Debit Card
+PM04	Net Banking
+PM05	Wallet
